@@ -62,5 +62,13 @@
     "long_title": "The Ironic Reason a Dentist Invented Cotton Candy",
     "short_title": "The Dentist Who Created Cotton Candy",
     "status": "sent"
+  },
+  {
+    "date": "2026-12-21",
+    "topic": "The Dirty Hands Discovery of Saccharin",
+    "hook": "The zero-calorie sweetener in your diet soda exists only because a 19th-century chemist forgot to wash his hands after handling toxic coal tar.",
+    "long_title": "The Disgusting Lab Mistake That Created Zero-Cal Sweeteners",
+    "short_title": "How Dirty Hands Created Diet Soda's Sweetener",
+    "status": "generated"
   }
 ]
